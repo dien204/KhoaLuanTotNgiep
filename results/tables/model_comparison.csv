@@ -1,0 +1,7 @@
+model,accuracy_percent,balanced_accuracy_percent,macro_f1_percent,worst_source_ba_percent,robust_score_percent,fps_t4_batch1,correct_rois,incorrect_rois
+EfficientNetV2-S,94.6569,95.5580,95.3873,88.8209,92.7608,54.36,1683,95
+DINOv2 ViT-S/14,96.2880,96.7584,96.9346,89.1913,93.8373,58.95,1712,66
+ResNet50,93.5883,93.1778,93.4215,86.6117,90.6976,74.04,1664,114
+MobileNetV3-Large,93.2508,93.8259,93.8241,88.0932,91.5317,146.23,1658,120
+ConvNeXt-Small,96.1755,96.6732,96.7622,89.3866,93.8120,42.75,1710,68
+Swin-Tiny,96.1755,96.6745,96.5862,90.8478,94.2908,51.24,1710,68

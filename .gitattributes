@@ -1,0 +1,7 @@
+*.apk filter=lfs diff=lfs merge=lfs -text
+*.aab filter=lfs diff=lfs merge=lfs -text
+*.pdf binary
+*.docx binary
+*.ipynb text eol=lf
+*.csv text eol=lf
+*.md text eol=lf

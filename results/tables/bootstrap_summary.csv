@@ -1,0 +1,7 @@
+model,macro_f1_percent,macro_f1_ci95_low,macro_f1_ci95_high,worst_source_ba_percent,worst_source_ba_ci95_low,worst_source_ba_ci95_high
+DINOv2 ViT-S/14,96.9346,95.92,97.79,89.1913,85.76,92.51
+ConvNeXt-Small,96.7622,95.48,97.78,89.3866,85.71,92.80
+Swin-Tiny,96.5862,95.23,97.71,90.8478,87.72,93.89
+EfficientNetV2-S,95.3873,93.85,96.70,88.8209,85.29,92.14
+MobileNetV3-Large,93.8241,91.98,95.47,88.0932,84.59,91.41
+ResNet50,93.4215,90.85,95.54,86.6117,83.01,90.07

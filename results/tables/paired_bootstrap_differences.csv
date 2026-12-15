@@ -1,0 +1,7 @@
+model_a,model_b,delta_macro_f1_points,macro_f1_ci95_low,macro_f1_ci95_high,delta_worst_source_ba_points,worst_source_ba_ci95_low,worst_source_ba_ci95_high
+DINOv2,ConvNeXt-Small,0.1724,-0.58,1.11,-0.1953,-2.47,2.07
+DINOv2,Swin-Tiny,0.3484,-0.33,1.11,-1.6565,-4.65,1.12
+DINOv2,MobileNetV3-Large,3.1105,1.72,4.66,1.0981,-2.08,4.35
+ConvNeXt-Small,Swin-Tiny,0.1760,-0.73,1.17,-1.4612,-3.94,0.85
+ConvNeXt-Small,MobileNetV3-Large,2.9381,1.45,4.56,1.2934,-1.58,4.24
+Swin-Tiny,MobileNetV3-Large,2.7621,1.47,4.22,2.7546,-0.11,5.84

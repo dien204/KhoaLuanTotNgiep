@@ -1,0 +1,7 @@
+model,parameters_million,checkpoint_mib,fps_t4_batch1,macro_roc_auc_percent,macro_average_precision_percent,ece_percent
+EfficientNetV2-S,21.62,83.36,54.36,98.1278,97.5933,3.0675
+DINOv2 ViT-S/14,22.78,86.98,58.95,98.3420,97.3231,2.6924
+ResNet50,25.24,96.62,74.04,97.9567,97.1196,3.7178
+MobileNetV3-Large,4.29,16.58,146.23,97.8988,97.1096,2.5363
+ConvNeXt-Small,50.70,193.54,42.75,98.7230,97.4329,3.6784
+Swin-Tiny,28.76,110.02,51.24,98.3535,97.6520,4.2687

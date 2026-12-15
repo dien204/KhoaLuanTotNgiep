@@ -1,0 +1,5 @@
+split,unripe,ripe,damaged,total_rois,groups
+train,3851,3786,595,8232,5181
+validation,839,825,119,1783,1110
+test,820,807,151,1778,1111
+total,5510,5418,865,11793,7402

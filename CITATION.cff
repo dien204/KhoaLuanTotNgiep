@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this academic project, please cite the thesis."
+title: "An Application for Supporting Durian Harvesting Based on Smartphone Images and Rind Color"
+type: software
+authors:
+  - family-names: "Nguyễn"
+    given-names: "Thị Mỹ Duyên"
+  - family-names: "Nguyễn"
+    given-names: "Thị Thúy Kiều"
+version: "1.0"
+date-released: "2026-12-15"
+institution: "Industrial University of Ho Chi Minh City"
+keywords:
+  - durian ripeness
+  - smartphone images
+  - rind color
+  - computer vision
+  - mobile inference

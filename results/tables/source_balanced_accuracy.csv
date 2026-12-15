@@ -1,0 +1,7 @@
+model,maturity_ba_percent,ripeness_ba_percent,thesis_ba_percent,worst_source_ba_percent
+EfficientNetV2-S,97.1617,88.8209,96.0548,88.8209
+DINOv2 ViT-S/14,98.6346,89.1913,97.2413,89.1913
+ResNet50,95.3004,86.6117,94.6541,86.6117
+MobileNetV3-Large,95.4455,88.0932,95.3414,88.0932
+ConvNeXt-Small,98.4251,89.3866,97.2573,89.3866
+Swin-Tiny,98.3225,90.8478,97.0264,90.8478
